@@ -133,3 +133,9 @@ Page 3 of Cookbook
 
 
 ### Activity 3
+Proof of work last week:
+https://github.com/damienzemanek/tacotruckgame/commit/29120cc06f5c8a5b6a34466abc221bf3bb15f7b9
+
+Proof of work this week:
+
+https://github.com/damienzemanek/tacotruckgame/commit/4edfc248e1d8f5199bc31d66d375c60888cc902e (Work In Progress)
