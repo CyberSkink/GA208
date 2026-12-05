@@ -105,4 +105,31 @@ I worked on: The critiques damien gave me on my code, The Cookbook UI system, an
 
 The plan is to work on (in addition to the things already on the list): a sentitivity slider and more greyboxing / placeholder assets if time allows, along with any UI tweaks and additions needed.
 
+## W14 (Weeks are kind of all over the place, sorry)
 
+### Activity 1
+Stated to be not required in email
+
+### Activity 2
+#### Logan's completed Tasks:
+Base for cookbook
+Gathering Feedback on playtests
+Tweaks to scritps as per critiqes
+Cookbook page 1
+Cookbook page flipping system
+
+
+#### Logan's Activities for this Milestone
+Procedural generation for cookware
+UI Tweaks
+Diagetic NPC thought bubble
+Placeholder Asset finished (Complete)
+Page 2 of Cookbook (Complete)
+Page 3 of Cookbook
+
+
+
+
+
+
+### Activity 3
