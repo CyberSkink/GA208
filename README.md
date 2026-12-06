@@ -120,7 +120,7 @@ Cookbook page flipping system
 
 
 #### Logan's Activities for this Milestone
-Procedural generation for cookware
+Procedural generation for cookware (In Progress)
 UI Tweaks
 Diagetic NPC thought bubble
 Placeholder Asset finished (Complete)
